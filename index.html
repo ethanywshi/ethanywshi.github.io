@@ -12,7 +12,7 @@
   <style>
     :root {
       /* Warm paper, charcoal type, and a restrained botanical accent. */
-      --substrate: #fafaf7;
+      --substrate: #faf9f5;
       --paper: #fff;
       --ink: #252c29;
       --ink-soft: #626b64;
@@ -22,7 +22,7 @@
       --accent-strong: #294f3c;
       --accent-soft: #edf2eb;
       --font-body: "Avenir Next", "Helvetica Neue", "PingFang SC", "Microsoft YaHei", sans-serif;
-      --font-heading: var(--font-body);
+      --font-heading: Georgia, "Times New Roman", serif;
       --font-mono: var(--font-body);
     }
 
@@ -38,48 +38,48 @@
     .skip-link { position: fixed; top: 12px; left: 16px; z-index: 10; padding: 10px 18px; background: var(--ink); color: var(--paper); transform: translateY(-160%); }
     .skip-link:focus { transform: translateY(0); color: var(--paper); }
 
-    .page { width: min(1080px, calc(100% - 96px)); margin: 0 auto; padding: 76px 0 32px; display: grid; grid-template-columns: 214px minmax(0, 1fr); column-gap: 84px; align-items: start; }
+    .page { width: min(1080px, calc(100% - 96px)); margin: 0 auto; padding: 56px 0 32px; display: grid; grid-template-columns: 214px minmax(0, 1fr); column-gap: 84px; align-items: start; }
     /* A quiet, sticky profile keeps the longer research column easy to navigate. */
     aside { position: sticky; top: 44px; min-width: 0; }
-    .profile-label { margin-bottom: 20px; font-size: 12px; font-weight: 500; letter-spacing: .015em; color: var(--ink-soft); }
-    .portrait { display: block; width: 164px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 43%; border-radius: 3px; background: #eceee7; }
-    h1 { margin: 23px 0 6px; font-family: var(--font-heading); font-size: 32px; font-weight: 600; line-height: 1.25; letter-spacing: -.025em; }
+    .portrait { display: block; width: 164px; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: center 43%; border-radius: 8px; background: #eceee7; }
+    h1 { margin: 23px 0 6px; font-family: var(--font-heading); font-size: 40px; font-weight: 400; line-height: 1.12; letter-spacing: -.045em; }
     .chinese-name { margin-bottom: 13px; font-family: var(--font-body); font-size: 16px; font-weight: 400; line-height: 1.5; letter-spacing: .04em; color: var(--ink-soft); }
     .role { max-width: 200px; color: var(--ink-soft); font-size: 12px; line-height: 1.75; }
     .links { display: flex; flex-wrap: wrap; column-gap: 22px; margin-top: 15px; font-size: 13px; }
     .link-pill { display: inline-flex; min-height: 44px; align-items: center; gap: 9px; color: var(--accent-strong); }
     .link-pill::after { content: "↗"; font-size: 12px; color: var(--accent); }
     .link-pill:hover { text-decoration: underline; }
-    nav { display: flex; flex-direction: column; align-items: stretch; gap: 1px; margin-top: 22px; padding-top: 19px; border-top: 1px solid var(--line); counter-reset: navigation; }
-    nav a { display: flex; align-items: center; gap: 16px; min-height: 36px; font-size: 13px; color: var(--ink-soft); counter-increment: navigation; }
-    nav a::before { content: counter(navigation, decimal-leading-zero); font-size: 11px; font-variant-numeric: tabular-nums; color: var(--ink-soft); }
+    nav { display: flex; flex-direction: column; align-items: stretch; gap: 1px; margin-top: 22px; padding-top: 19px; border-top: 1px solid var(--line); }
+    nav a { display: flex; align-items: center; gap: 16px; min-height: 36px; font-size: 13px; color: var(--ink-soft); }
     nav a:hover, nav a[aria-current="location"] { color: var(--accent-strong); text-decoration: none; }
-    nav a[aria-current="location"]::before { color: var(--accent-strong); opacity: 1; }
-    nav a[aria-current="location"]::after { content: ""; width: 17px; height: 1px; margin-left: auto; background: var(--accent); }
+    nav a[aria-current="location"] { font-weight: 600; }
+    nav a[aria-current="location"]::after { content: ""; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
 
     main { --meta-column: 139px; --content-gap: 25px; min-width: 0; outline: none; }
     .intro { padding: 0 0 42px; }
     .intro-header { margin-bottom: 22px; }
-    .intro h2 { margin: 0; font-family: var(--font-heading); font-size: 22px; font-weight: 600; line-height: 1.4; letter-spacing: -.015em; color: var(--ink); }
-    .intro-body { width: 100%; }
+    .intro h2 { margin: 0; font-family: var(--font-heading); font-size: 30px; font-weight: 400; line-height: 1.18; letter-spacing: -.035em; color: var(--ink); }
+    .intro-body { max-width: 70ch; }
     .intro p { margin-top: 15px; color: var(--ink-soft); font-size: 15.5px; line-height: 1.8; }
-    .intro p:first-child { margin-top: 0; color: var(--ink); }
+    .intro p:first-child { margin-top: 0; color: var(--ink); font-size: 18px; line-height: 1.55; }
     .intro p a { color: var(--accent-strong); text-decoration: underline; }
     section { padding: 35px 0 38px; border-top: 1px solid var(--line); scroll-margin-top: 0; }
     .section-title, .vision-header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; min-width: 0; margin-bottom: 23px; }
-    h3 { margin: 0; font-family: var(--font-heading); font-size: 22px; font-weight: 600; line-height: 1.4; letter-spacing: -.015em; }
+    h3 { margin: 0; font-family: var(--font-heading); font-size: 30px; font-weight: 400; line-height: 1.18; letter-spacing: -.035em; }
     .section-note { color: var(--ink-soft); font-size: 12px; line-height: 1.6; text-align: right; }
     .kicker { margin-bottom: 14px; color: var(--accent); font-family: var(--font-mono); font-size: 10px; letter-spacing: .12em; text-transform: uppercase; }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 17px; }
     .chip { padding: 3px 9px; background: var(--accent-soft); color: var(--accent-strong); font-size: 11px; }
 
-    .vision-frame { margin: 0; }
-    .vision-link { position: relative; display: block; border: 1px solid var(--line); border-radius: 3px; overflow: hidden; background: var(--paper); }
+    .vision-frame { margin: 0; container-type: inline-size; }
+    .vision-link { position: relative; display: block; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; background: var(--paper); }
     .vision-link:hover { border-color: var(--line-strong); }
     .vision-link::after { content: "View full size ↗"; position: absolute; bottom: 9px; right: 9px; padding: 5px 9px; background: var(--paper); color: var(--accent-strong); border: 1px solid var(--line); font-size: 10px; opacity: 0; transition: opacity 160ms ease; }
     .vision-link:hover::after, .vision-link:focus-visible::after { opacity: 1; }
-    .vision-image { display: block; width: 100%; height: auto; }
-    .vision-caption { margin-top: 11px; color: var(--ink-soft); font-size: 12px; line-height: 1.65; }
+    .vision-image { display: block; width: 100%; height: auto; aspect-ratio: 780 / 290; }
+    @container (max-width: 575px) { .vision-image { aspect-ratio: 340 / 386; } }
+    .vision-test { max-width: 72ch; margin-top: 12px; color: var(--ink-soft); font-size: 15px; }
+    .vision-caption { margin: 0 0 16px; font-size: 18px; line-height: 1.45; color: var(--ink); }
 
     .list { display: grid; }
     .item { display: grid; grid-template-columns: var(--meta-column) minmax(0, 1fr); gap: var(--content-gap); padding: 22px 0; border-top: 1px solid var(--line); align-items: start; }
@@ -99,24 +99,24 @@
     .paper-badge { display: inline-block; padding: 2px 7px; border: 1px solid var(--line-strong); color: var(--accent); font-size: 10px; }
     .paper-title { margin: 0 0 7px; font-size: 15px; font-weight: 500; line-height: 1.7; }
     .paper-text { font-size: 14px; line-height: 1.8; color: var(--ink-soft); }
-    .project-grid { display: flex; flex-direction: column; }
-    .project-card { display: grid; grid-template-columns: var(--meta-column) minmax(0, 1fr); align-items: start; gap: 4px var(--content-gap); min-width: 0; }
-    .project-header { display: contents; }
-    .project-icon { grid-column: 1; grid-row: 1 / 3; width: 36px; height: 36px; object-fit: contain; border-radius: 7px; }
-    .project-title { grid-column: 2; grid-row: 1; font-size: 16px; font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; }
-    .project-links { grid-column: 2; grid-row: 2; min-width: 0; display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+    .project-card { min-width: 0; padding: 17px 18px 8px; border: 1px solid var(--line); border-radius: 10px; background: var(--paper); }
+    .project-card:focus-within, .project-card:hover { border-color: var(--line-strong); }
+    .project-header { display: flex; align-items: center; gap: 13px; }
+    .project-icon { width: 36px; height: 36px; object-fit: contain; border-radius: 7px; }
+    .project-title { font-size: 17px; font-weight: 600; line-height: 1.35; }
+    .project-links { display: flex; flex-wrap: wrap; gap: 0 20px; margin-top: 5px; }
     .project-link { display: inline-flex; align-items: center; min-height: 44px; color: var(--accent-strong); font-size: 13px; }
     .site-footer { display: flex; align-items: baseline; justify-content: space-between; flex-wrap: wrap; gap: 12px 24px; padding: 22px 0 0; border-top: 1px solid var(--line); color: var(--ink-soft); font-size: 12px; }
     .site-footer a { display: inline-flex; align-items: center; min-height: 44px; gap: 9px; }
 
     @media (max-width: 1100px) {
       .page { width: calc(100% - 72px); grid-template-columns: 194px minmax(0, 1fr); column-gap: 55px; padding-top: 56px; }
-      h1 { font-size: 30px; }
+      h1 { font-size: 36px; }
     }
     @media (max-width: 860px) {
       .page { width: min(680px, calc(100% - 64px)); grid-template-columns: minmax(0, 1fr); padding-top: 36px; }
       aside { position: static; display: grid; grid-template-columns: 116px minmax(0, 1fr); gap: 0 28px; align-items: start; }
-      .profile-label { grid-column: 1 / -1; margin-bottom: 19px; }
       .portrait { width: 116px; }
       h1 { margin-top: 0; font-size: 32px; }
       .chinese-name { margin-bottom: 8px; }
@@ -124,7 +124,6 @@
       .links { margin-top: 5px; }
       nav { grid-column: 1 / -1; flex-direction: row; justify-content: space-between; flex-wrap: wrap; gap: 0 18px; margin-top: 27px; padding: 9px 0; border-bottom: 1px solid var(--line); }
       nav a { min-height: 44px; font-size: 13px; gap: 6px; }
-      nav a::before { display: none; }
       nav a[aria-current="location"]::after { width: 4px; height: 4px; border-radius: 50%; margin-left: 0; }
       main { margin-top: 38px; }
       .intro { padding-bottom: 34px; }
@@ -134,7 +133,7 @@
       .page { width: calc(100% - 40px); padding: 26px 0 20px; }
       aside { grid-template-columns: 92px minmax(0, 1fr); column-gap: 20px; }
       .portrait { width: 92px; }
-      h1 { font-size: 26px; margin-bottom: 5px; }
+      h1 { font-size: 34px; margin-bottom: 5px; }
       .chinese-name { font-size: 14px; margin-bottom: 8px; }
       .role { font-size: 12px; line-height: 1.6; }
       .links { margin-top: 3px; font-size: 13px; gap: 18px; }
@@ -145,18 +144,19 @@
       .intro-header { margin-bottom: 17px; }
       .intro p { font-size: 15px; line-height: 1.8; }
       section { padding: 27px 0 31px; }
-      h3, .intro h2 { font-size: 21px; }
+      h3, .intro h2 { font-size: 26px; }
       .section-title, .vision-header { margin-bottom: 20px; gap: 12px; }
       .section-note { font-size: 11px; max-width: 105px; }
       .vision-link::after { display: none; }
-      .vision-caption { font-size: 11px; }
+      .vision-caption { font-size: 17px; }
       .item { padding: 20px 0; }
       .date { font-size: 11px; }
       .item-logo { width: 35px; height: 35px; }
       .item-title { font-size: 14px; }
       .item-text, .paper-text { font-size: 14px; }
       .paper-title { font-size: 15px; }
-      .project-links { gap: 20px; }
+      .project-grid { grid-template-columns: 1fr; gap: 8px; }
+      .project-card { padding: 14px 16px 4px; }
       .project-link { font-size: 12px; }
       .site-footer { font-size: 11px; gap: 5px 16px; padding-top: 14px; }
     }
@@ -170,7 +170,7 @@
       .page { display: block; width: 100%; padding: 0; }
       aside { position: static; display: block; border-bottom: 1px solid var(--line); padding-bottom: 20px; }
       .portrait { float: right; width: 88px; }
-      .profile-label, nav, .skip-link, .site-footer { display: none; }
+      nav, .skip-link, .site-footer { display: none; }
       h1 { margin-top: 0; }
       main { margin-top: 24px; }
       section { break-inside: avoid; }
@@ -182,12 +182,11 @@
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="page" data-page-node-id="Mg7sIiJ1wVC5G00ig058i1">
     <aside data-page-node-id="RFpd0UHlIOYKtZlvwUIh3D">
-      <p class="profile-label">Academic homepage</p>
       <img class="portrait" src="images/yaowen-shi.jpg" alt="Yaowen Shi" width="390" height="567" fetchpriority="high" data-page-node-id="IK9qekSJ3oCDN5qynGOssD">
       <div data-page-node-id="1lFuy8WMdX3mUz7mb2kpgM">
         <h1 data-page-node-id="mYTQpA7J2O5DBT7Lf13mkS">Yaowen Shi</h1>
         <p class="chinese-name" lang="zh-CN" data-page-node-id="VgUGIJ2U18wxzDnr1dgaLX">石耀文</p>
-        <p class="role" data-page-node-id="0CLBxUwHJkE8PQbTvgEVhr">Generative AI · Agentic Systems</p>
+        <p class="role" data-page-node-id="0CLBxUwHJkE8PQbTvgEVhr">Agent Learning · Data Synthesis</p>
         <div class="links" data-page-node-id="sLeXAtLSrwElTSHWif6KQh">
           <a class="link-pill" href="CV_Yaowen_Shi.pdf" data-page-node-id="8aMfGXpYAFmXDRtm9v5YVe">Resume</a>
           <a class="link-pill" href="mailto:ethan_ywshi@foxmail.com" data-page-node-id="EorPZK5d4updGt4pyWKy91">Email</a>
@@ -195,10 +194,10 @@
       </div>
       <nav aria-label="Page navigation" data-page-node-id="0FnwBFdBCtdBY6Nji4yJA2">
         <a href="#about" data-page-node-id="PblfP9IAGqdj1NTmZXUSFx">About</a>
+        <a href="#projects" data-page-node-id="x7v2SuRVi0e4XrPyfAByad">Projects</a>
         <a href="#vision" data-page-node-id="CXdiJpUUu06Kuo9FuKigVL">Vision</a>
         <a href="#experience" data-page-node-id="nRdrSC1VIKqcU42A3nwodD">Experience</a>
         <a href="#papers" data-page-node-id="fKpDMW8CXdBhDm5Sxb0e9o">Papers</a>
-        <a href="#projects" data-page-node-id="x7v2SuRVi0e4XrPyfAByad">Projects</a>
         <a href="#awards" data-page-node-id="K6tKqmUgLWyXHquABcotLq">Awards</a>
       </nav>
     </aside>
@@ -210,16 +209,45 @@
         </div>
         <div class="intro-body" data-page-node-id="JiviMxLWMDALOGMWxHZOox">
           <p data-page-node-id="fOZManMnKXkQmY1NUU82mb">
-            I am an undergraduate student at South China University of Technology, working on LLM agents and agentic reinforcement learning.
+            I study how AI agents learn from experience. I am an undergraduate at South China University of Technology.
           </p>
           <p data-page-node-id="lwcMOH8kukb1gy2BLO8cND">
-            My research focuses on large-scale synthesis of verifiable agentic training data: I build executable environments that yield tasks with automatic correctness checks, and use execution feedback as reward to train agents that plan, act, and self-correct over long horizons.
+            My starting point is the training data. I build environments that can generate many tasks, let agents try different approaches, and check what worked. I use that feedback for post-training.
           </p>
           <p data-page-node-id="EnvEEZOnfkyHT00Q3g6PkP">
-            I am especially interested in the co-design of environments, data synthesis, and reinforcement learning algorithms for general-purpose agents.
+            My longer-term interest is expertise. When an agent learns a field’s tools and methods, can it choose a good approach to a problem it has never seen? Which of those skills can it bring to another field?
           </p>
         </div>
       </div>
+
+      <section id="projects" data-page-node-id="N8R6ydwxiQqCfpCfOfp2tx">
+        <div class="section-title" data-page-node-id="LlqihWs01UemNflzJzfCo3">
+          <h3 data-page-node-id="k4zRjVcF7NFrJFCb3vo8bK">Projects</h3>
+          <span class="section-note" data-page-node-id="AqKvv80JAbqMQjicqqF5ZL">Open-source work</span>
+        </div>
+        <div class="project-grid" data-page-node-id="snziQmqe0Wqf6VtBZBn1bE">
+          <article class="project-card" data-page-node-id="Peam9VFd2n98gVBToOPRaT">
+            <div class="project-header" data-page-node-id="LvJgRQufpdB7SYBmCynmdg">
+              <img class="project-icon" src="images/OpenDinq-icon.png" alt="" width="38" height="38" data-page-node-id="ILfgJc4etvMSVuOjK6DOZ4">
+              <p class="project-title" data-page-node-id="QEXsxYLDvPZfQmMQjPI6OM">OpenDinq</p>
+            </div>
+            <div class="project-links" data-page-node-id="MvMXMzBhKU6mHGqv4HheIs">
+              <a class="project-link" href="https://breevio.github.io/OpenDinq/" data-page-node-id="x3zffmEQM7q4xJKWTgKyqd">Homepage ↗</a>
+              <a class="project-link" href="https://github.com/Breevio/OpenDinq" data-page-node-id="rVymESe9c5pvtICxhDBalG">Repository ↗</a>
+            </div>
+          </article>
+          <article class="project-card">
+            <div class="project-header">
+              <img class="project-icon" src="images/3d-code-factory.svg" alt="" width="38" height="38">
+              <p class="project-title">3D Code Factory</p>
+            </div>
+            <div class="project-links">
+              <a class="project-link" href="3d-code-factory/">Homepage ↗</a>
+              <a class="project-link" href="https://github.com/Breevio/3d-code-factory">Repository ↗</a>
+            </div>
+          </article>
+        </div>
+      </section>
 
       <section class="vision-card" id="vision" data-page-node-id="vKSRw3QkSoo1YiuniYySUD">
         <div class="vision-header" data-page-node-id="0NWdVzoPCNuCSCNUDhvIk2">
@@ -227,10 +255,11 @@
           <span class="section-note" data-page-node-id="C8BIgIrRrLbv6E189aXqgN">Long-term goal</span>
         </div>
         <figure class="vision-frame" data-page-node-id="eiHqSCSfkmUry2dLQ5YcZk">
-          <a class="vision-link" href="images/research-goal.webp" target="_blank" rel="noopener noreferrer" aria-label="View research vision diagram at full size">
-            <img class="vision-image" src="images/research-goal.webp" width="1672" height="941" alt="Long-term research goal: multimodal agents for open-ended creation" loading="lazy" data-page-node-id="IRaAn5T3Njkbabn8aStUHM">
+          <figcaption class="vision-caption">What kinds of training data help an agent develop expertise, and when do they help most?</figcaption>
+          <a class="vision-link" href="images/domain-agent-training.svg" target="_blank" rel="noopener noreferrer" aria-label="View research vision diagram at full size">
+            <img class="vision-image" src="images/domain-agent-training.svg" alt="Data synthesis and learning objectives overlap at the research goal of domain expertise." loading="lazy" data-page-node-id="IRaAn5T3Njkbabn8aStUHM">
           </a>
-          <figcaption class="vision-caption">Multimodal agents for open-ended creation. Click to explore the diagram.</figcaption>
+          <p class="vision-test">I’d compare what agents learn from the same source material during pre-training, mid-training, and post-training. The test is how well they handle unfamiliar problems in the field.</p>
         </figure>
       </section>
 
@@ -271,35 +300,6 @@
             <p class="paper-title" data-page-node-id="VTxUosDwamvHCcJ7i2TM9W">Selected papers will be listed after public release.</p>
             <p class="paper-text" data-page-node-id="ZmxBwf2UJizevGKoMOTq8H">Current research focuses on agentic reinforcement learning and verifiable data synthesis for LLM agents.</p>
           </div>
-        </div>
-      </section>
-
-      <section id="projects" data-page-node-id="N8R6ydwxiQqCfpCfOfp2tx">
-        <div class="section-title" data-page-node-id="LlqihWs01UemNflzJzfCo3">
-          <h3 data-page-node-id="k4zRjVcF7NFrJFCb3vo8bK">Projects</h3>
-          <span class="section-note" data-page-node-id="AqKvv80JAbqMQjicqqF5ZL">Open-source work</span>
-        </div>
-        <div class="project-grid" data-page-node-id="snziQmqe0Wqf6VtBZBn1bE">
-          <article class="project-card" data-page-node-id="Peam9VFd2n98gVBToOPRaT">
-            <div class="project-header" data-page-node-id="LvJgRQufpdB7SYBmCynmdg">
-              <img class="project-icon" src="images/OpenDinq-icon.png" alt="" width="38" height="38" data-page-node-id="ILfgJc4etvMSVuOjK6DOZ4">
-              <p class="project-title" data-page-node-id="QEXsxYLDvPZfQmMQjPI6OM">OpenDinq</p>
-            </div>
-            <div class="project-links" data-page-node-id="MvMXMzBhKU6mHGqv4HheIs">
-              <a class="project-link" href="https://breevio.github.io/OpenDinq/" data-page-node-id="x3zffmEQM7q4xJKWTgKyqd">Homepage ↗</a>
-              <a class="project-link" href="https://github.com/Breevio/OpenDinq" data-page-node-id="rVymESe9c5pvtICxhDBalG">Repository ↗</a>
-            </div>
-          </article>
-          <article class="project-card">
-            <div class="project-header">
-              <img class="project-icon" src="images/3d-code-factory.svg" alt="" width="38" height="38">
-              <p class="project-title">3D Code Factory</p>
-            </div>
-            <div class="project-links">
-              <a class="project-link" href="3d-code-factory/">Homepage ↗</a>
-              <a class="project-link" href="https://github.com/Breevio/3d-code-factory">Repository ↗</a>
-            </div>
-          </article>
         </div>
       </section>
 
